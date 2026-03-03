@@ -8,6 +8,9 @@
 
 /* Begin PBXFileReference section */
 		CA657A582F51C58500AE3368 /* whatstheuv.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = whatstheuv.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		WGTFR012F51C60000AE3368 /* WhatstheuvWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WhatstheuvWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		WGTSW12F51C60100AE3368 /* WhatstheuvWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatstheuvWidget.swift; sourceTree = "<group>"; };
+		WGTSW22F51C60100AE3368 /* WhatstheuvWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatstheuvWidgetBundle.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +19,22 @@
 			path = whatstheuv;
 			sourceTree = "<group>";
 		};
+		WGTSYNC2F51C60000AE3368 /* WhatstheuvWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WhatstheuvWidget;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		CA657A552F51C58400AE3368 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		WGTFMW2F51C60000AE3368 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,14 +48,26 @@
 			isa = PBXGroup;
 			children = (
 				CA657A5A2F51C58500AE3368 /* whatstheuv */,
+				WGTGRP02F51C60000AE3368 /* WhatstheuvWidget */,
 				CA657A592F51C58500AE3368 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		WGTGRP02F51C60000AE3368 /* WhatstheuvWidget */ = {
+			isa = PBXGroup;
+			children = (
+				WGTSYNC2F51C60000AE3368 /* WhatstheuvWidget */,
+				WGTSW12F51C60100AE3368 /* WhatstheuvWidget.swift */,
+				WGTSW22F51C60100AE3368 /* WhatstheuvWidgetBundle.swift */,
+			);
+			path = WhatstheuvWidget;
 			sourceTree = "<group>";
 		};
 		CA657A592F51C58500AE3368 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				CA657A582F51C58500AE3368 /* whatstheuv.app */,
+				WGTFR012F51C60000AE3368 /* WhatstheuvWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +82,12 @@
 				CA657A542F51C58400AE3368 /* Sources */,
 				CA657A552F51C58400AE3368 /* Frameworks */,
 				CA657A562F51C58400AE3368 /* Resources */,
+				WGTEMB02F51C60000AE3368 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				WGTDEP02F51C60000AE3368 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				CA657A5A2F51C58500AE3368 /* whatstheuv */,
@@ -69,6 +98,28 @@
 			productName = whatstheuv;
 			productReference = CA657A582F51C58500AE3368 /* whatstheuv.app */;
 			productType = "com.apple.product-type.application";
+		};
+		WGTTGT02F51C60000AE3368 /* WhatstheuvWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = WGTBCL02F51C60000AE3368 /* Build configuration list for PBXNativeTarget "WhatstheuvWidget" */;
+			buildPhases = (
+				WGTSRC02F51C60000AE3368 /* Sources */,
+				WGTFMW2F51C60000AE3368 /* Frameworks */,
+				WGTRES02F51C60000AE3368 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				WGTSYNC2F51C60000AE3368 /* WhatstheuvWidget */,
+			);
+			name = WhatstheuvWidget;
+			packageProductDependencies = (
+			);
+			productName = WhatstheuvWidget;
+			productReference = WGTFR012F51C60000AE3368 /* WhatstheuvWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +132,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					CA657A572F51C58400AE3368 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					WGTTGT02F51C60000AE3368 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -100,12 +154,20 @@
 			projectRoot = "";
 			targets = (
 				CA657A572F51C58400AE3368 /* whatstheuv */,
+				WGTTGT02F51C60000AE3368 /* WhatstheuvWidget */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		CA657A562F51C58400AE3368 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		WGTRES02F51C60000AE3368 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +184,54 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		WGTSRC02F51C60000AE3368 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				WGTBS12F51C60100AE3368 /* WhatstheuvWidget.swift in Sources */,
+				WGTBS22F51C60100AE3368 /* WhatstheuvWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		WGTEMB02F51C60000AE3368 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				WGTBLD02F51C60000AE3368 /* WhatstheuvWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXBuildFile section */
+		WGTBLD02F51C60000AE3368 /* WhatstheuvWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = WGTFR012F51C60000AE3368 /* WhatstheuvWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		WGTBS12F51C60100AE3368 /* WhatstheuvWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = WGTSW12F51C60100AE3368 /* WhatstheuvWidget.swift */; };
+		WGTBS22F51C60100AE3368 /* WhatstheuvWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = WGTSW22F51C60100AE3368 /* WhatstheuvWidgetBundle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		WGTPXY02F51C60000AE3368 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA657A502F51C58400AE3368 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = WGTTGT02F51C60000AE3368;
+			remoteInfo = WhatstheuvWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		WGTDEP02F51C60000AE3368 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = WGTTGT02F51C60000AE3368 /* WhatstheuvWidget */;
+			targetProxy = WGTPXY02F51C60000AE3368 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		CA657A612F51C58700AE3368 /* Debug */ = {
@@ -244,12 +353,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = whatstheuv/whatstheuvDebug.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6WQT76J8WY;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "\"Your location is needed to show UV index for your area\"";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -286,12 +398,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = whatstheuv/whatstheuv.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6WQT76J8WY;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "\"Your location is needed to show UV index for your area\"";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -323,6 +438,64 @@
 			};
 			name = Release;
 		};
+		WGTCFG02F51C60000AE3368 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WhatstheuvWidget/WhatstheuvWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6WQT76J8WY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhatstheuvWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "What's the UV";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jackie.whatstheuv.WhatstheuvWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		WGTCFG22F51C60000AE3368 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WhatstheuvWidget/WhatstheuvWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6WQT76J8WY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhatstheuvWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "What's the UV";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jackie.whatstheuv.WhatstheuvWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -340,6 +513,15 @@
 			buildConfigurations = (
 				CA657A642F51C58700AE3368 /* Debug */,
 				CA657A652F51C58700AE3368 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		WGTBCL02F51C60000AE3368 /* Build configuration list for PBXNativeTarget "WhatstheuvWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				WGTCFG02F51C60000AE3368 /* Debug */,
+				WGTCFG22F51C60000AE3368 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -1,0 +1,12 @@
+{
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/ContentView.swift" : {
+    "abi-baseline-json" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv.abi.json",
+    "const-values" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.swiftconstvalues",
+    "dependencies" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.d",
+    "diagnostics" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.dia",
+    "objc-header" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-Swift.h",
+    "swiftdoc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv.swiftdoc",
+    "swiftmodule" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv.swiftmodule",
+    "swiftsourceinfo" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv.swiftsourceinfo"
+  }
+}

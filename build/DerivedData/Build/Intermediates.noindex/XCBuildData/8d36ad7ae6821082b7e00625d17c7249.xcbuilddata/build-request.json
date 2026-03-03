@@ -1,0 +1,66 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "eb222e151c404d4efbbcadc19f6cbc6963de7983fed91469d2417f67ca72c673"
+    }
+  ],
+  "containerPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "macosx",
+      "sdk" : "macosx26.0",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Release",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "COLOR_DIAGNOSTICS" : "YES",
+          "diagnostic_message_length" : "80",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

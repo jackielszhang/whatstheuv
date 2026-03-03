@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Products/Release/whatstheuv.app/Contents/MacOS/whatstheuv'
+relocations:     []
+...

@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'whatstheuv' in project 'whatstheuv'
+➜ Explicit dependency on target 'WhatstheuvWidget' in project 'whatstheuv'
+Target 'WhatstheuvWidget' in project 'whatstheuv' (no dependencies)

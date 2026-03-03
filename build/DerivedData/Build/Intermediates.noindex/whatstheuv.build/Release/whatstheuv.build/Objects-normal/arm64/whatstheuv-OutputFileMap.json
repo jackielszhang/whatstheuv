@@ -1,0 +1,46 @@
+{
+  "" : {
+    "const-values" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.swiftconstvalues",
+    "dependencies" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.d",
+    "diagnostics" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.dia",
+    "emit-module-dependencies" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary-emit-module.dia",
+    "pch" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuv-primary.swiftdeps"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/ContentView.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/LocationManager.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/LocationManager.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/LocationManager.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/LocationManager.o"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/SharedUVStore.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/SharedUVStore.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/SharedUVStore.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/SharedUVStore.o"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/UVModel.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/UVModel.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/UVModel.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/UVModel.o"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/UVService.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/UVService.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/UVService.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/UVService.o"
+  },
+  "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/whatstheuv/whatstheuvApp.swift" : {
+    "index-unit-output-path" : "/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuvApp.o",
+    "llvm-bc" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuvApp.bc",
+    "object" : "/Users/jackiez/Documents/GitHub/whatstheuv/whatstheuv/build/DerivedData/Build/Intermediates.noindex/whatstheuv.build/Release/whatstheuv.build/Objects-normal/arm64/whatstheuvApp.o"
+  }
+}
